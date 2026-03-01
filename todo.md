@@ -1,0 +1,28 @@
+# Dirt Road Map Updates
+
+- [x] Change "Dirt Road Solutions" to "Immeasura Growth Partners" at top of hero
+- [x] Change tagline to "You have to know where you are going to know which road to take."
+- [x] Upgrade to full-stack with database (webdev_add_feature web-db-user)
+- [x] Build backend API to save road map submissions
+- [x] Create database schema for road map data
+- [x] Connect frontend to backend for data capture on submit
+- [x] Add PDF export/download button at bottom of road map
+- [x] Test everything end-to-end
+- [x] Save checkpoint and deliver
+- [x] Make dirt road wider and more realistic (not cartoonish)
+- [x] Make the road curvy instead of straight
+- [x] Ensure road texture looks like actual dirt (no stripes, no paved look)
+- [x] Replace SVG dirt road with photorealistic dirt texture image
+- [x] Use CSS clip-path/mask to shape the photo texture into a winding road
+- [x] Add real shrub/bush images scattered along the road edges
+- [x] Ensure the road looks like a literal dirt road, not cartoonish
+- [x] Remove all bushes/shrubs from the road
+- [x] Make dirt road much wider (60-70% of page width) — car-width wide
+- [x] Match sandy/clay dirt texture from reference photo (THEDIRTROAD.jpg)
+- [x] Allow goal cards to overlay the road surface
+- [x] Add required email field at top alongside name/company
+- [x] Gate form so users can't proceed without email address
+- [x] Remove standalone PDF download button — submit only
+- [x] Update backend schema to store email
+- [x] On submit, notify owner with lead info
+- [x] Change "Ready to Commit?" to "Ready to commit to your success journey?"

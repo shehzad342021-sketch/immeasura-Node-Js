@@ -1,0 +1,8 @@
+Road redesign review:
+- Road is now MUCH wider (160px mobile, 220px desktop) - good
+- Road has realistic dirt texture with multiple layers - good
+- Road curves/winds as it goes down the page - good
+- The road has organic rough edges, gravel scatter, rut marks - realistic
+- Year 1 marker is on the left with connector line going to the road - good
+- The road surface shows warm earth tones with depth
+- Need to scroll more to verify all markers and the BHAG section

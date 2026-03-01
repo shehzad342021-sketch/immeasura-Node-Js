@@ -1,0 +1,8 @@
+Photorealistic road review v3:
+- The road now uses actual dirt texture photo - much more realistic than SVG
+- Bushes are appearing along the edges - good variety with 3 different bush types
+- The road is still a bit narrow - need to widen the container more
+- Bush positioning looks decent - some on left, some on right
+- The road has organic rough edges from the displacement filter
+- Need to make the road wider overall for more visual impact
+- The dirt texture is clearly photographic, not cartoon

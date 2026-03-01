@@ -1,0 +1,9 @@
+Photorealistic road review v3 final:
+
+The road now uses actual dirt texture photography clipped to a winding SVG path shape. It is significantly wider (280px on desktop) and clearly reads as a real dirt road. The bushes are scattered along both sides of the road at various positions, providing a natural outdoor feel. The road curves and winds naturally down the page.
+
+The overall effect is much more realistic than the previous SVG-only approach. The dirt texture has natural color variation, grain, and the organic rough edges from the displacement filter add to the realism. The bushes add depth and context.
+
+The road is now clearly photorealistic, not cartoonish. The winding path creates visual interest and the mile markers are well-positioned alongside it.
+
+All markers visible: Year 1, Year 3, Year 5, Year 10, BHAG. Each has Personal Life Goal and Business Goal fields. Submit and Download buttons visible at bottom.

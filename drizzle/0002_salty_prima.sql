@@ -1,0 +1,1 @@
+ALTER TABLE `roadmap_submissions` ADD `email` varchar(320) NOT NULL;

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771534105139,
+      "tag": "0000_lean_mimic",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771534177751,
+      "tag": "0001_perfect_hedge_knight",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1771537428878,
+      "tag": "0002_salty_prima",
+      "breakpoints": true
+    }
+  ]
+}

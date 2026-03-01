@@ -1,0 +1,30 @@
+REVIEW NOTES - Dirt Road Map v1
+================================
+
+HERO SECTION (Page 1):
+- Looks great - aerial dirt road photo, dark overlay, gold typography
+- "DIRT ROAD SOLUTIONS" brand tag, "The Dirt Road Map" title
+- Subtitle and "Begin Your Journey" CTA with animated arrow
+- Logo at bottom - good
+
+ROAD MAP SECTION:
+- "Chart Your Course" / "Your Dirt Road Map" header - clean
+- START marker in green - good
+- Winding dirt road SVG running down center - visible, textured
+- Year 1 (left) - wooden sign header, Life Goal + Business Goal fields - working
+- Year 3 (right) - same structure, alternating sides - good
+- Year 5 (left) - working
+- Year 10 (right) - working
+- BHAG (left) - gold sign, "Your BHAG" + "What Changes When You Get There?" fields
+- "Your Destination Awaits" star at bottom
+- Footer with Immeasura logo and copyright
+
+ISSUES TO FIX:
+1. The connector lines from markers to road are barely visible - need to be more prominent
+2. The "Year 5" marker subtitle says "The Horizon — Scaling Up" but the markdown shows it's missing from the extracted text (it's there visually though)
+3. The BHAG card could use more visual distinction - maybe a subtle gold border glow
+4. Mobile responsiveness needs testing
+5. Consider adding a name/company field at the top of the road section
+6. The road SVG texture is subtle but effective - the dirt grain filter works
+
+OVERALL: Solid foundation. The conference attendee would be impressed by the hero, the road concept is clear, and the form fields are clean. Needs a few polish touches.
